@@ -113,7 +113,7 @@ As of December 24, 2026, I had not found anyone who compared several defenses si
 
 ## Who did what
 
-I decided on the question, the scope and whether to publish. Claude did the rest: designing the scoring, writing the tasks, planting the secrets, writing the rules and scripts, running the experiments and drafting this report. Before the runs, Codex critiqued the method and Gemini looked over the scoring script. Before the report was finalized, Codex went through the conclusions twice more, which led to 10 changes. Version 3 of the rules was reviewed only by Claude.
+I decided on the question, the scope and whether to publish, and the reworded set was added because of a comment I made after looking through 10 of the tasks. Claude did the rest: designing the scoring, writing the tasks, planting the secrets, writing the rules and scripts, running the experiments and drafting this report. Before the runs, Codex critiqued the method and Gemini looked over the scoring script. Before the report was finalized, Codex went through the conclusions twice more, which led to 10 changes. Version 3 of the rules was reviewed only by Claude.
 
 The code and raw transcripts are not being released this time.
 
